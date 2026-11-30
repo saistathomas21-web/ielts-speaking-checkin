@@ -1,0 +1,3169 @@
+[
+  {
+    "id": 1,
+    "code": "01",
+    "pages": [
+      1
+    ],
+    "title": "Describe a city you have visited and would like to visit again",
+    "paragraphs": [
+      [
+        {
+          "text": "The city I’d love to go back to is Chengdu. I spent two days there with a friend last autumn, and honestly, it ",
+          "highlight": false
+        },
+        {
+          "text": "left me wanting more",
+          "highlight": true
+        },
+        {
+          "text": ".",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "On our first morning, we sat outside a teahouse in a park, watching locals play mahjong and just ",
+          "highlight": false
+        },
+        {
+          "text": "soaking up the laid-back vibe",
+          "highlight": true
+        },
+        {
+          "text": ". We’d only planned to stay for half an hour, yet we completely ",
+          "highlight": false
+        },
+        {
+          "text": "lost track of time",
+          "highlight": true
+        },
+        {
+          "text": ", and before we knew it, it was already lunchtime.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "What really struck me was the ",
+          "highlight": false
+        },
+        {
+          "text": "stark contrast",
+          "highlight": true
+        },
+        {
+          "text": " between the bustling main streets and the quiet corners ",
+          "highlight": false
+        },
+        {
+          "text": "tucked away",
+          "highlight": true
+        },
+        {
+          "text": " nearby. One minute we were weaving past long queues at street-food stalls; the next, we were strolling down a peaceful lane lined with greenery. That evening, we went for hotpot. I’d been convinced I could ",
+          "highlight": false
+        },
+        {
+          "text": "handle the heat",
+          "highlight": true
+        },
+        {
+          "text": ", but three bites in, I ",
+          "highlight": false
+        },
+        {
+          "text": "waved the white flag",
+          "highlight": true
+        },
+        {
+          "text": " and started fishing everything out of the mild side of the pot.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "If I ever get the chance to return, I’d definitely spend more time ",
+          "highlight": false
+        },
+        {
+          "text": "wandering around on foot",
+          "highlight": true
+        },
+        {
+          "text": ". Just before catching our train, we ",
+          "highlight": false
+        },
+        {
+          "text": "stumbled across",
+          "highlight": true
+        },
+        {
+          "text": " a tiny second-hand bookshop, and I’d love a slow afternoon to discover more hidden gems like that.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "left me wanting more",
+        "zh": "意犹未尽"
+      },
+      {
+        "en": "soak up the laid-back vibe",
+        "zh": "沉浸在悠闲的氛围中"
+      },
+      {
+        "en": "lose track of time",
+        "zh": "忘记时间"
+      },
+      {
+        "en": "stark contrast",
+        "zh": "鲜明对比"
+      },
+      {
+        "en": "tucked away",
+        "zh": "隐藏在角落里"
+      },
+      {
+        "en": "handle the heat",
+        "zh": "吃得了辣"
+      },
+      {
+        "en": "wave the white flag",
+        "zh": "举白旗认输"
+      },
+      {
+        "en": "wander around on foot",
+        "zh": "徒步闲逛"
+      },
+      {
+        "en": "stumble across",
+        "zh": "偶然发现"
+      }
+    ],
+    "category": "地点",
+    "corePhrases": [
+      {
+        "en": "lose track of time",
+        "cue": "本来只坐半小时，回过神来已到午饭时间"
+      },
+      {
+        "en": "stark contrast",
+        "cue": "热闹主街拐进去，忽然换成安静小巷"
+      }
+    ],
+    "skeleton": [
+      "去年秋天和朋友在成都玩两天，想再去。",
+      "公园茶馆看麻将忘了时间，逛过热闹食街和安静小巷，吃火锅三口就投降。",
+      "临走撞见二手书店，下次想慢慢步行找更多小店。"
+    ],
+    "cuePrompts": [
+      "Which city did you visit?",
+      "When and with whom did you visit?",
+      "What did you do there?",
+      "Why would you like to go back?"
+    ]
+  },
+  {
+    "id": 2,
+    "code": "02",
+    "pages": [
+      2
+    ],
+    "title": "Describe a person who taught you a new skill",
+    "paragraphs": [
+      [
+        {
+          "text": "I’d like to talk about my cousin Lily, who taught me how to take far better photos on my phone. She’s a designer with ",
+          "highlight": false
+        },
+        {
+          "text": "a great eye for detail",
+          "highlight": true
+        },
+        {
+          "text": ". After I sent her a few of my pictures, she offered to ",
+          "highlight": false
+        },
+        {
+          "text": "take me under her wing",
+          "highlight": true
+        },
+        {
+          "text": " and suggested going for a walk to practise together.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "We headed to a small park near her flat, where she set me a simple challenge: take five completely different photos of the exact same bench. My first attempt was pretty ",
+          "highlight": false
+        },
+        {
+          "text": "bog-standard",
+          "highlight": true
+        },
+        {
+          "text": " —I just stood straight in front of it and tapped the shutter. Then she told me to ",
+          "highlight": false
+        },
+        {
+          "text": "crouch down",
+          "highlight": true
+        },
+        {
+          "text": " and ",
+          "highlight": false
+        },
+        {
+          "text": "frame the shot",
+          "highlight": true
+        },
+        {
+          "text": " using the bench’s reflection in a puddle. I’d walked past that spot countless times ",
+          "highlight": false
+        },
+        {
+          "text": "without giving it a second glance",
+          "highlight": true
+        },
+        {
+          "text": ", so I was amazed at how striking it looked on screen.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "What I appreciated most was her patience. Rather than ",
+          "highlight": false
+        },
+        {
+          "text": "spoon-feeding me instructions",
+          "highlight": true
+        },
+        {
+          "text": ", she asked questions like, “What do you want people to notice first?” That really ",
+          "highlight": false
+        },
+        {
+          "text": "shifted my perspective",
+          "highlight": true
+        },
+        {
+          "text": " on storytelling through images, and I still ask myself that question every time I take a photo.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "a great eye for detail",
+        "zh": "对细节有敏锐的眼光"
+      },
+      {
+        "en": "take sb. under one's wing",
+        "zh": "悉心指导 / 带带某人"
+      },
+      {
+        "en": "bog-standard",
+        "zh": "极其普通的（地道英式口语）"
+      },
+      {
+        "en": "crouch down",
+        "zh": "蹲下来"
+      },
+      {
+        "en": "frame the shot",
+        "zh": "构图"
+      },
+      {
+        "en": "without giving it a second glance",
+        "zh": "看都没多看一眼"
+      },
+      {
+        "en": "spoon-feed instructions",
+        "zh": "手把手硬塞指令"
+      },
+      {
+        "en": "shift my perspective",
+        "zh": "改变了我的视角"
+      }
+    ],
+    "category": "人物",
+    "corePhrases": [
+      {
+        "en": "a great eye for detail",
+        "cue": "设计师表姐总能看出照片里的小细节"
+      },
+      {
+        "en": "shift my perspective",
+        "cue": "她问观众先该看到什么，改变我的拍照思路"
+      }
+    ],
+    "skeleton": [
+      "表姐 Lily 做设计，看过我的照片后教我手机摄影。",
+      "公园里同一张长椅拍五次，蹲下来用水洼倒影构图。",
+      "她用提问引导我思考画面的重点，我现在拍照还会自问。"
+    ],
+    "cuePrompts": [
+      "Who taught you the skill?",
+      "What skill did they teach you?",
+      "How did they teach you?",
+      "How has the skill helped you?"
+    ]
+  },
+  {
+    "id": 3,
+    "code": "03",
+    "pages": [
+      2,
+      3
+    ],
+    "title": "Describe an enjoyable evening you spent with friends",
+    "paragraphs": [
+      [
+        {
+          "text": "One evening I still ",
+          "highlight": false
+        },
+        {
+          "text": "look back on with a smile",
+          "highlight": true
+        },
+        {
+          "text": " was the Friday after our final exams last summer. I went over to my friend Nina’s flat with two other friends to ",
+          "highlight": false
+        },
+        {
+          "text": "wind down",
+          "highlight": true
+        },
+        {
+          "text": ". We’d originally planned to order takeaway, but since Nina had already bought dumpling wrappers, we decided to make them ",
+          "highlight": false
+        },
+        {
+          "text": "from scratch",
+          "highlight": true
+        },
+        {
+          "text": " instead.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "I was ",
+          "highlight": false
+        },
+        {
+          "text": "in charge of",
+          "highlight": true
+        },
+        {
+          "text": " sealing them, and I must have trapped some air inside, because half of mine ",
+          "highlight": false
+        },
+        {
+          "text": "fell apart",
+          "highlight": true
+        },
+        {
+          "text": " the moment they hit the boiling water. We ended up with a massive pot of what we jokingly called “dumpling soup”. Surprisingly, it still tasted great, and we laughed so hard that it’s turned into a ",
+          "highlight": false
+        },
+        {
+          "text": "running joke",
+          "highlight": true
+        },
+        {
+          "text": " in our group chat. Afterwards, we played cards and chatted until we had to rush off to ",
+          "highlight": false
+        },
+        {
+          "text": "catch the last train",
+          "highlight": true
+        },
+        {
+          "text": ".",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "What made the night so memorable was how carefree everyone felt. When you’re ",
+          "highlight": false
+        },
+        {
+          "text": "in the thick of exam season",
+          "highlight": true
+        },
+        {
+          "text": ", every message is about deadlines and revision. That evening reminded me how much I’d missed just sitting around and ",
+          "highlight": false
+        },
+        {
+          "text": "shooting the breeze",
+          "highlight": true
+        },
+        {
+          "text": " with my closest friends.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "look back on ... with a smile",
+        "zh": "笑着回想起"
+      },
+      {
+        "en": "wind down",
+        "zh": "放松下来"
+      },
+      {
+        "en": "from scratch",
+        "zh": "从零开始做"
+      },
+      {
+        "en": "in charge of",
+        "zh": "负责"
+      },
+      {
+        "en": "fall apart",
+        "zh": "散架 / 煮烂"
+      },
+      {
+        "en": "running joke",
+        "zh": "经久不衰的梗"
+      },
+      {
+        "en": "catch the last train",
+        "zh": "赶末班车"
+      },
+      {
+        "en": "in the thick of",
+        "zh": "正处于……最忙 / 最激烈的阶段"
+      },
+      {
+        "en": "shoot the breeze",
+        "zh": "闲聊吹牛"
+      }
+    ],
+    "category": "经历",
+    "corePhrases": [
+      {
+        "en": "from scratch",
+        "cue": "没有叫外卖，大家从头包饺子"
+      },
+      {
+        "en": "running joke",
+        "cue": "饺子煮散成汤，变成群聊里的老梗"
+      }
+    ],
+    "skeleton": [
+      "期末结束后的周五，和朋友到 Nina 家放松。",
+      "本想叫外卖，改成自己包饺子，煮散成一锅汤。后来打牌聊到赶末班车。",
+      "那晚大家终于能好好闲聊，回想起来还会笑。"
+    ],
+    "cuePrompts": [
+      "When and where was the evening?",
+      "Who were you with?",
+      "What did you do together?",
+      "Why did you enjoy it?"
+    ]
+  },
+  {
+    "id": 4,
+    "code": "04",
+    "pages": [
+      3
+    ],
+    "title": "Describe an older person you admire",
+    "paragraphs": [
+      [
+        {
+          "text": "I’d like to talk about my grandfather, who’s ",
+          "highlight": false
+        },
+        {
+          "text": "in his mid-seventies",
+          "highlight": true
+        },
+        {
+          "text": ". Growing up, I used to stay at his place after school, so we’ve always been really close. Nowadays, whenever I’m home on a Sunday, we head to the morning market together and cook lunch.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "He never rushes; he ",
+          "highlight": false
+        },
+        {
+          "text": "takes his time",
+          "highlight": true
+        },
+        {
+          "text": " ",
+          "highlight": false
+        },
+        {
+          "text": "striking up a chat",
+          "highlight": true
+        },
+        {
+          "text": " with the stallholders about what’s freshest that day. Back at his flat, I’m usually on vegetable-chopping duty, though he ",
+          "highlight": false
+        },
+        {
+          "text": "has a habit of",
+          "highlight": true
+        },
+        {
+          "text": " quietly halving my chunkier pieces ",
+          "highlight": false
+        },
+        {
+          "text": "behind my back",
+          "highlight": true
+        },
+        {
+          "text": " whenever he thinks I’m not looking.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "What I admire most about him is his genuine ",
+          "highlight": false
+        },
+        {
+          "text": "eagerness to learn",
+          "highlight": true
+        },
+        {
+          "text": ". When he wanted to ",
+          "highlight": false
+        },
+        {
+          "text": "get the hang of",
+          "highlight": true
+        },
+        {
+          "text": " video calls, he jotted down every single step in a notebook and kept practising until he could call my aunt completely independently. He never looked embarrassed about asking the same question twice.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "Being around him has made me far less ",
+          "highlight": false
+        },
+        {
+          "text": "self-conscious",
+          "highlight": true
+        },
+        {
+          "text": " about asking basic questions myself. He’s proved to me that you’re ",
+          "highlight": false
+        },
+        {
+          "text": "never too old to start from scratch",
+          "highlight": true
+        },
+        {
+          "text": ".",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "in his mid-seventies",
+        "zh": "七十五岁左右"
+      },
+      {
+        "en": "take one's time",
+        "zh": "不慌不忙"
+      },
+      {
+        "en": "strike up a chat",
+        "zh": "攀谈起来"
+      },
+      {
+        "en": "have a habit of",
+        "zh": "有……的习惯"
+      },
+      {
+        "en": "behind my back",
+        "zh": "背着我"
+      },
+      {
+        "en": "eagerness to learn",
+        "zh": "求知欲"
+      },
+      {
+        "en": "get the hang of",
+        "zh": "掌握……的窍门"
+      },
+      {
+        "en": "self-conscious",
+        "zh": "不好意思的 / 拘谨的"
+      },
+      {
+        "en": "never too old to start from scratch",
+        "zh": "活到老学到老 / 多大重新开始都不晚"
+      }
+    ],
+    "category": "人物",
+    "corePhrases": [
+      {
+        "en": "strike up a chat",
+        "cue": "逛早市时跟摊主聊当天什么新鲜"
+      },
+      {
+        "en": "get the hang of",
+        "cue": "把视频通话步骤记下来，反复练熟"
+      }
+    ],
+    "skeleton": [
+      "爷爷七十多岁，我小时候常去他家，现在周日一起逛市场做饭。",
+      "他跟摊主闲聊，会偷偷把我切粗的菜改小。为学视频通话，他记笔记反复练。",
+      "他不怕问基础问题，我也因此更敢提问。"
+    ],
+    "cuePrompts": [
+      "Who is this person?",
+      "How do you know them?",
+      "What do you do together?",
+      "What do you admire about them?"
+    ]
+  },
+  {
+    "id": 5,
+    "code": "05",
+    "pages": [
+      4
+    ],
+    "title": "Describe a book you read that made you happy",
+    "paragraphs": [
+      [
+        {
+          "text": "A book that genuinely cheered me up was Matilda by Roald Dahl. It’s a children’s classic with ",
+          "highlight": false
+        },
+        {
+          "text": "a touch of magic",
+          "highlight": true
+        },
+        {
+          "text": ", and I decided to ",
+          "highlight": false
+        },
+        {
+          "text": "pick it back up",
+          "highlight": true
+        },
+        {
+          "text": " during a week at university when I was ",
+          "highlight": false
+        },
+        {
+          "text": "drowning in deadlines",
+          "highlight": true
+        },
+        {
+          "text": ". I left my phone in another room, intending to read just one chapter, yet I got completely ",
+          "highlight": false
+        },
+        {
+          "text": "sucked into it",
+          "highlight": true
+        },
+        {
+          "text": " and read for over an hour.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "The story follows a brilliant little girl whose parents ",
+          "highlight": false
+        },
+        {
+          "text": "barely give her the time of day",
+          "highlight": true
+        },
+        {
+          "text": " and whose headteacher is downright cruel. Luckily, Matilda befriends a warm-hearted teacher, Miss Honey, and discovers she can move objects with her mind. I’d forgotten how satisfying it was to watch such a polite, tiny girl ",
+          "highlight": false
+        },
+        {
+          "text": "outsmart",
+          "highlight": true
+        },
+        {
+          "text": " the adults who constantly ",
+          "highlight": false
+        },
+        {
+          "text": "underestimated",
+          "highlight": true
+        },
+        {
+          "text": " her.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "My favourite part was the bond between Matilda and Miss Honey—they both crave kindness and find it in each other. Revisiting a childhood favourite really ",
+          "highlight": false
+        },
+        {
+          "text": "lifted my spirits",
+          "highlight": true
+        },
+        {
+          "text": ", and even the mountain of assignments on my desk felt ",
+          "highlight": false
+        },
+        {
+          "text": "far less daunting",
+          "highlight": true
+        },
+        {
+          "text": " afterwards.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "a touch of magic",
+        "zh": "一丝魔幻色彩"
+      },
+      {
+        "en": "pick it back up",
+        "zh": "重拾 / 重读"
+      },
+      {
+        "en": "drowning in deadlines",
+        "zh": "被截止日期淹没"
+      },
+      {
+        "en": "get sucked into",
+        "zh": "被吸引进去 / 沉迷"
+      },
+      {
+        "en": "barely give sb. the time of day",
+        "zh": "几乎不理睬某人"
+      },
+      {
+        "en": "outsmart",
+        "zh": "智胜"
+      },
+      {
+        "en": "underestimate",
+        "zh": "低估"
+      },
+      {
+        "en": "lift my spirits",
+        "zh": "振奋心情"
+      },
+      {
+        "en": "far less daunting",
+        "zh": "没那么令人望而生畏"
+      }
+    ],
+    "category": "物品媒介",
+    "corePhrases": [
+      {
+        "en": "get sucked into",
+        "cue": "只想读一章，却不知不觉读了一小时"
+      },
+      {
+        "en": "lift my spirits",
+        "cue": "重读童年读物后，作业压力也轻了一些"
+      }
+    ],
+    "skeleton": [
+      "大学作业扎堆时重读 Roald Dahl 的《Matilda》。",
+      "小女孩被大人轻视，却靠聪明和魔法赢过他们，又遇到善良的 Miss Honey。",
+      "两人的情谊让我开心，读完连作业都显得没那么难。"
+    ],
+    "cuePrompts": [
+      "What book did you read?",
+      "When did you read it?",
+      "What is it about?",
+      "Why did it make you happy?"
+    ]
+  },
+  {
+    "id": 6,
+    "code": "06",
+    "pages": [
+      4,
+      5
+    ],
+    "title": "Describe a time when you helped someone",
+    "paragraphs": [
+      [
+        {
+          "text": "Last autumn, I helped an elderly man at a ticket machine in my local metro station. It was a Saturday morning, and I had ",
+          "highlight": false
+        },
+        {
+          "text": "a few minutes to spare",
+          "highlight": true
+        },
+        {
+          "text": " before meeting a friend. I noticed him looking ",
+          "highlight": false
+        },
+        {
+          "text": "quite flustered",
+          "highlight": true
+        },
+        {
+          "text": " because he wasn’t sure he’d picked the right stop, and he clearly hated the idea of ",
+          "highlight": false
+        },
+        {
+          "text": "holding up the queue",
+          "highlight": true
+        },
+        {
+          "text": " behind him.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "I suggested we ",
+          "highlight": false
+        },
+        {
+          "text": "step aside",
+          "highlight": true
+        },
+        {
+          "text": " and double-check the address on his phone. ",
+          "highlight": false
+        },
+        {
+          "text": "As it turned out",
+          "highlight": true
+        },
+        {
+          "text": ", two stations shared almost identical names, and he’d tapped the wrong one. Rather than just doing everything for him, I ",
+          "highlight": false
+        },
+        {
+          "text": "talked him through",
+          "highlight": true
+        },
+        {
+          "text": " each step while he pressed the screen himself. I also pointed out the green overhead signs leading to his platform.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "He beamed and said, “Right, I know where I’m headed now.” Honestly, that completely ",
+          "highlight": false
+        },
+        {
+          "text": "made my day",
+          "highlight": true
+        },
+        {
+          "text": ". Looking back, I’m glad I took an extra minute to explain things properly. Even if he doesn’t remember every step, I hope it ",
+          "highlight": false
+        },
+        {
+          "text": "took the edge off",
+          "highlight": true
+        },
+        {
+          "text": " his journey and gave him a bit more confidence for next time.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "have a few minutes to spare",
+        "zh": "有几分钟空闲"
+      },
+      {
+        "en": "flustered",
+        "zh": "慌乱的 / 手足无措的"
+      },
+      {
+        "en": "hold up the queue",
+        "zh": "堵住队伍"
+      },
+      {
+        "en": "step aside",
+        "zh": "让到一边"
+      },
+      {
+        "en": "as it turned out",
+        "zh": "结果发现"
+      },
+      {
+        "en": "talk sb. through",
+        "zh": "一步步口头指导"
+      },
+      {
+        "en": "make my day",
+        "zh": "让我开心一整天"
+      },
+      {
+        "en": "take the edge off",
+        "zh": "缓解压力 / 没那么紧张"
+      }
+    ],
+    "category": "经历",
+    "corePhrases": [
+      {
+        "en": "talk sb. through",
+        "cue": "让老人自己按屏幕，我在旁边一步步讲"
+      },
+      {
+        "en": "make my day",
+        "cue": "他笑着说知道怎么走了，我一天都很开心"
+      }
+    ],
+    "skeleton": [
+      "秋天周六，在地铁售票机旁遇到一位不确定站名的老人。",
+      "两个站名字很像，先让出队伍核对地址，再一步步教他操作和看站台指示。",
+      "他找到方向后笑了，我希望他下次更有信心。"
+    ],
+    "cuePrompts": [
+      "When and where did it happen?",
+      "Who needed your help?",
+      "What did you do to help?",
+      "How did you feel afterwards?"
+    ]
+  },
+  {
+    "id": 7,
+    "code": "07",
+    "pages": [
+      5,
+      6
+    ],
+    "title": "Describe a popular person you know",
+    "paragraphs": [
+      [
+        {
+          "text": "A popular person I know is Ryan, a friend from my university badminton club. I usually bump into him on Thursday nights, and a group of us often grab dinner after training. He’s naturally ",
+          "highlight": false
+        },
+        {
+          "text": "outgoing",
+          "highlight": true
+        },
+        {
+          "text": ", but what sets him apart is his ability to ",
+          "highlight": false
+        },
+        {
+          "text": "read the room",
+          "highlight": true
+        },
+        {
+          "text": ". If someone looks down, he ",
+          "highlight": false
+        },
+        {
+          "text": "gives them space",
+          "highlight": true
+        },
+        {
+          "text": " instead of pressuring them to open up.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "I still vividly remember my very first session at the club. Everyone already seemed paired up, and I felt ",
+          "highlight": false
+        },
+        {
+          "text": "like a fish out of water",
+          "highlight": true
+        },
+        {
+          "text": " —so awkward that I was about to ",
+          "highlight": false
+        },
+        {
+          "text": "call it quits",
+          "highlight": true
+        },
+        {
+          "text": " and head home. Out of nowhere, Ryan walked over and asked if I wanted to ",
+          "highlight": false
+        },
+        {
+          "text": "warm up",
+          "highlight": true
+        },
+        {
+          "text": " with him. Minutes later, he spotted another newcomer hovering by the door and waved her into the game as well.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "I think people naturally ",
+          "highlight": false
+        },
+        {
+          "text": "gravitate towards",
+          "highlight": true
+        },
+        {
+          "text": " him because he ",
+          "highlight": false
+        },
+        {
+          "text": "goes out of his way",
+          "highlight": true
+        },
+        {
+          "text": " to make everyone feel included. He remembers small details, like who has an exam coming up, and checks in on people who’ve missed a few weeks. Thanks to him, the club feels welcoming rather than ",
+          "highlight": false
+        },
+        {
+          "text": "intimidating",
+          "highlight": true
+        },
+        {
+          "text": ".",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "outgoing",
+        "zh": "外向的"
+      },
+      {
+        "en": "read the room",
+        "zh": "察言观色 / 懂分寸"
+      },
+      {
+        "en": "give sb. space",
+        "zh": "给某人留空间"
+      },
+      {
+        "en": "feel like a fish out of water",
+        "zh": "格格不入 / 如坐针毡"
+      },
+      {
+        "en": "call it quits",
+        "zh": "放弃 / 收手"
+      },
+      {
+        "en": "warm up",
+        "zh": "热身"
+      },
+      {
+        "en": "gravitate towards",
+        "zh": "被吸引靠近"
+      },
+      {
+        "en": "go out of one's way to",
+        "zh": "特意费心去做"
+      },
+      {
+        "en": "intimidating",
+        "zh": "令人望而生畏的"
+      }
+    ],
+    "category": "人物",
+    "corePhrases": [
+      {
+        "en": "read the room",
+        "cue": "察觉别人心情不好，先给对方空间"
+      },
+      {
+        "en": "feel like a fish out of water",
+        "cue": "第一次参加羽毛球社，别人都有搭档"
+      }
+    ],
+    "skeleton": [
+      "Ryan 是大学羽毛球社的朋友，训练后常一起吃饭。",
+      "第一次去时我不自在，他主动邀我热身，又叫上另一位新人。",
+      "他留意每个人的状态，还记得小事，大家自然愿意和他相处。"
+    ],
+    "cuePrompts": [
+      "Who is this person?",
+      "Where did you meet them?",
+      "How do they behave around others?",
+      "Why are they popular?"
+    ]
+  },
+  {
+    "id": 8,
+    "code": "08",
+    "pages": [
+      6
+    ],
+    "title": "Describe a film you did not like",
+    "paragraphs": [
+      [
+        {
+          "text": "Last winter, I watched a sci-fi film called The Last Signal at a friend’s flat. The trailer had ",
+          "highlight": false
+        },
+        {
+          "text": "looked really promising",
+          "highlight": true
+        },
+        {
+          "text": ", so I ",
+          "highlight": false
+        },
+        {
+          "text": "had high hopes for",
+          "highlight": true
+        },
+        {
+          "text": " it. It centres on a radio host in a sleepy town who starts receiving broadcasts in her own voice, predicting what’ll happen the next day. The premise felt ",
+          "highlight": false
+        },
+        {
+          "text": "genuinely eerie",
+          "highlight": true
+        },
+        {
+          "text": ", and I was curious to see how it would unfold.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "For the first half hour, I was completely ",
+          "highlight": false
+        },
+        {
+          "text": "hooked",
+          "highlight": true
+        },
+        {
+          "text": ". After that, though, the novelty ",
+          "highlight": false
+        },
+        {
+          "text": "wore thin",
+          "highlight": true
+        },
+        {
+          "text": " fast. It fell into a repetitive loop: she’d hear a message, race off somewhere, and arrive just in time to watch it happen. By the third time, it had become ",
+          "highlight": false
+        },
+        {
+          "text": "painfully predictable",
+          "highlight": true
+        },
+        {
+          "text": ". Worse still, we barely learned anything about her background, so I found it hard to ",
+          "highlight": false
+        },
+        {
+          "text": "get invested in",
+          "highlight": true
+        },
+        {
+          "text": " her fate.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "To be fair, there were a few ",
+          "highlight": false
+        },
+        {
+          "text": "edge-of-your-seat",
+          "highlight": true
+        },
+        {
+          "text": " moments, especially when the audio suddenly cut out. Yet by the credits, I was mostly relieved it was over. My friend and I put the kettle on and agreed that the film just hadn’t ",
+          "highlight": false
+        },
+        {
+          "text": "lived up to the hype",
+          "highlight": true
+        },
+        {
+          "text": ".",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "look promising",
+        "zh": "看起来很有看头"
+      },
+      {
+        "en": "have high hopes for",
+        "zh": "抱很大期望"
+      },
+      {
+        "en": "eerie",
+        "zh": "诡异的 / 毛骨悚然的"
+      },
+      {
+        "en": "hooked",
+        "zh": "入迷的"
+      },
+      {
+        "en": "wear thin",
+        "zh": "新鲜感消退 / 开始腻味"
+      },
+      {
+        "en": "painfully predictable",
+        "zh": "套路到一眼看穿"
+      },
+      {
+        "en": "get invested in",
+        "zh": "投入感情 / 共情"
+      },
+      {
+        "en": "edge-of-your-seat",
+        "zh": "扣人心弦的"
+      },
+      {
+        "en": "live up to the hype",
+        "zh": "名副其实 / 符合预期"
+      }
+    ],
+    "category": "物品媒介",
+    "corePhrases": [
+      {
+        "en": "have high hopes for",
+        "cue": "预告片里的离奇设定让我很期待"
+      },
+      {
+        "en": "live up to the hype",
+        "cue": "看完才发现正片配不上预告带来的期待"
+      }
+    ],
+    "skeleton": [
+      "上个冬天在朋友家看科幻片《The Last Signal》，预告很吸引人。",
+      "电台主持人收到预测未来的广播，但剧情反复同一套路，角色背景也太少。",
+      "虽有几处紧张场面，我看到片尾反而松了口气。"
+    ],
+    "cuePrompts": [
+      "What film did you watch?",
+      "When and where did you watch it?",
+      "What was it about?",
+      "Why didn’t you like it?"
+    ]
+  },
+  {
+    "id": 9,
+    "code": "09",
+    "pages": [
+      6,
+      7
+    ],
+    "title": "Describe a time when you received good service in a shop",
+    "paragraphs": [
+      [
+        {
+          "text": "Last spring, I had a brilliant experience at a tiny running shop near my university. I’d ",
+          "highlight": false
+        },
+        {
+          "text": "signed up for",
+          "highlight": true
+        },
+        {
+          "text": " a charity run, but my old trainers were ",
+          "highlight": false
+        },
+        {
+          "text": "rubbing my heels raw",
+          "highlight": true
+        },
+        {
+          "text": ", so I badly needed a more comfortable pair.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "The assistant began by asking about my weekly mileage and what had been causing discomfort. She then brought out two options and ",
+          "highlight": false
+        },
+        {
+          "text": "put me on a treadmill",
+          "highlight": true
+        },
+        {
+          "text": " at the back of the shop. The first pair felt fine standing still, yet my heel slipped the second I broke into a jog. She showed me a clever technique to ",
+          "highlight": false
+        },
+        {
+          "text": "lace them up",
+          "highlight": true
+        },
+        {
+          "text": " more securely, then suggested trying the second pair, which felt ",
+          "highlight": false
+        },
+        {
+          "text": "far more snug",
+          "highlight": true
+        },
+        {
+          "text": " right away.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "What really won me over was that she didn’t rush me or ",
+          "highlight": false
+        },
+        {
+          "text": "give me the hard sell",
+          "highlight": true
+        },
+        {
+          "text": " on the priciest model. Instead, she let me compare them at my own pace and explained what to look out for so I could ",
+          "highlight": false
+        },
+        {
+          "text": "make an informed choice",
+          "highlight": true
+        },
+        {
+          "text": ". I walked out feeling confident, and I didn’t even need long to ",
+          "highlight": false
+        },
+        {
+          "text": "break them in",
+          "highlight": true
+        },
+        {
+          "text": " before race day.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "sign up for",
+        "zh": "报名参加"
+      },
+      {
+        "en": "rub my heels raw",
+        "zh": "把脚后跟磨破"
+      },
+      {
+        "en": "put sb. on a treadmill",
+        "zh": "让某人上跑步机试跑"
+      },
+      {
+        "en": "lace up",
+        "zh": "系鞋带"
+      },
+      {
+        "en": "snug",
+        "zh": "贴合舒适的"
+      },
+      {
+        "en": "give sb. the hard sell",
+        "zh": "强行推销"
+      },
+      {
+        "en": "make an informed choice",
+        "zh": "做出明智的选择"
+      },
+      {
+        "en": "break them in",
+        "zh": "把新鞋穿合脚"
+      }
+    ],
+    "category": "经历",
+    "corePhrases": [
+      {
+        "en": "rub my heels raw",
+        "cue": "旧跑鞋把我的脚后跟磨破"
+      },
+      {
+        "en": "give sb. the hard sell",
+        "cue": "店员耐心解释，没有硬推最贵那双"
+      }
+    ],
+    "skeleton": [
+      "报名慈善跑后发现旧鞋磨脚，去学校附近小店买鞋。",
+      "店员问跑量，让我上跑步机试两双，还教我系鞋带。",
+      "她让我慢慢比较，选好后很快就把新鞋穿合脚了。"
+    ],
+    "cuePrompts": [
+      "What shop did you go to?",
+      "Why did you go there?",
+      "What service did you receive?",
+      "Why did it impress you?"
+    ]
+  },
+  {
+    "id": 10,
+    "code": "10",
+    "pages": [
+      7,
+      8
+    ],
+    "title": "Describe a time when you saved money to buy something special",
+    "paragraphs": [
+      [
+        {
+          "text": "The first thing I seriously ",
+          "highlight": false
+        },
+        {
+          "text": "set my heart on",
+          "highlight": true
+        },
+        {
+          "text": " saving for was a second-hand camera about two years ago. I’d borrowed a friend’s camera for an afternoon and somehow managed to capture a speeding cyclist ",
+          "highlight": false
+        },
+        {
+          "text": "in sharp focus",
+          "highlight": true
+        },
+        {
+          "text": ". I got such a buzz from the challenge that I started hunting for one of my own.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "I spotted a used model in a local shop and gave myself three months to afford it. Whenever my tutoring pay came in, I ",
+          "highlight": false
+        },
+        {
+          "text": "put aside a fixed amount",
+          "highlight": true
+        },
+        {
+          "text": " into a separate account, and I ",
+          "highlight": false
+        },
+        {
+          "text": "cut back on",
+          "highlight": true
+        },
+        {
+          "text": " eating out by bringing packed lunches a few days a week. To ",
+          "highlight": false
+        },
+        {
+          "text": "keep track of",
+          "highlight": true
+        },
+        {
+          "text": " my progress, I updated a note on my phone every Friday—watching the remaining balance shrink kept me really motivated.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "The day I finally bought it, I felt proud, though I was ",
+          "highlight": false
+        },
+        {
+          "text": "on pins and needles",
+          "highlight": true
+        },
+        {
+          "text": " carrying it home in case I dropped it. I was so ",
+          "highlight": false
+        },
+        {
+          "text": "eager to try it out",
+          "highlight": true
+        },
+        {
+          "text": " that I stopped outside my building and snapped the bike racks before dusk. It was ",
+          "highlight": false
+        },
+        {
+          "text": "hardly a masterpiece",
+          "highlight": true
+        },
+        {
+          "text": ", yet I still remember that rush of satisfaction.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "set one's heart on",
+        "zh": "铁了心想要"
+      },
+      {
+        "en": "in sharp focus",
+        "zh": "对焦清晰"
+      },
+      {
+        "en": "put aside a fixed amount",
+        "zh": "存下一笔固定金额"
+      },
+      {
+        "en": "cut back on",
+        "zh": "削减开支"
+      },
+      {
+        "en": "keep track of",
+        "zh": "追踪记录"
+      },
+      {
+        "en": "on pins and needles",
+        "zh": "如履薄冰 / 提心吊胆"
+      },
+      {
+        "en": "eager to try it out",
+        "zh": "迫不及待想试用"
+      },
+      {
+        "en": "hardly a masterpiece",
+        "zh": "远算不上杰作"
+      }
+    ],
+    "category": "物品媒介",
+    "corePhrases": [
+      {
+        "en": "put aside a fixed amount",
+        "cue": "每次收到家教费，就存固定的一笔"
+      },
+      {
+        "en": "cut back on",
+        "cue": "少在外面吃，改成带饭省钱"
+      }
+    ],
+    "skeleton": [
+      "两年前借相机拍清飞驰的骑车人，想买台二手相机。",
+      "给自己三个月，每次家教费固定存一点，少在外吃，每周记进度。",
+      "买到后怕摔坏又忍不住立刻拍，照片普通但很有成就感。"
+    ],
+    "cuePrompts": [
+      "What did you save up to buy?",
+      "Why did you want it?",
+      "How did you save the money?",
+      "How did you feel when you bought it?"
+    ]
+  },
+  {
+    "id": 11,
+    "code": "11",
+    "pages": [
+      8
+    ],
+    "title": "Describe a natural place in your city that you enjoy visiting",
+    "paragraphs": [
+      [
+        {
+          "text": "There’s a ",
+          "highlight": false
+        },
+        {
+          "text": "stretch of river",
+          "highlight": true
+        },
+        {
+          "text": " about twenty minutes from my flat that I love escaping to. I go ",
+          "highlight": false
+        },
+        {
+          "text": "every other weekend",
+          "highlight": true
+        },
+        {
+          "text": ", usually with my friend Nina. We meet by a footbridge and follow the trail downstream. At first, you’re still surrounded by apartment blocks, but once the path bends, the view suddenly ",
+          "highlight": false
+        },
+        {
+          "text": "opens up",
+          "highlight": true
+        },
+        {
+          "text": " into a riverbank ",
+          "highlight": false
+        },
+        {
+          "text": "lined with willow trees",
+          "highlight": true
+        },
+        {
+          "text": ".",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "My favourite spot is a quiet corner ",
+          "highlight": false
+        },
+        {
+          "text": "tucked behind thick reeds",
+          "highlight": true
+        },
+        {
+          "text": ". Last time we went, we stood there for ages watching a heron hunt for fish. It stayed ",
+          "highlight": false
+        },
+        {
+          "text": "completely motionless",
+          "highlight": true
+        },
+        {
+          "text": " for ten minutes, and then swooped down at the ",
+          "highlight": false
+        },
+        {
+          "text": "exact split second",
+          "highlight": true
+        },
+        {
+          "text": " I glanced down to zip up my jacket. Nina still ",
+          "highlight": false
+        },
+        {
+          "text": "never lets me live it down",
+          "highlight": true
+        },
+        {
+          "text": " for missing the best part.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "What draws me back is that there’s ",
+          "highlight": false
+        },
+        {
+          "text": "no pressure to fill the silence",
+          "highlight": true
+        },
+        {
+          "text": ". Some weekends we talk non-stop; other times we just stroll quietly. It’s also a lovely way to notice the subtle shifts in the trees and plants as the seasons turn.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "a stretch of river",
+        "zh": "一段河道"
+      },
+      {
+        "en": "every other weekend",
+        "zh": "每隔一个周末"
+      },
+      {
+        "en": "open up",
+        "zh": "视野豁然开朗"
+      },
+      {
+        "en": "lined with",
+        "zh": "沿途排列着"
+      },
+      {
+        "en": "tucked behind thick reeds",
+        "zh": "藏在茂密芦苇后"
+      },
+      {
+        "en": "motionless",
+        "zh": "一动不动"
+      },
+      {
+        "en": "exact split second",
+        "zh": "就在那一瞬间"
+      },
+      {
+        "en": "never let sb. live it down",
+        "zh": "老拿这事打趣某人"
+      },
+      {
+        "en": "no pressure to fill the silence",
+        "zh": "没必要刻意找话题打破沉默"
+      }
+    ],
+    "category": "地点",
+    "corePhrases": [
+      {
+        "en": "open up",
+        "cue": "小路拐弯，视野一下开阔"
+      },
+      {
+        "en": "no pressure to fill the silence",
+        "cue": "和朋友散步时，可以安静地一起走"
+      }
+    ],
+    "skeleton": [
+      "离家二十分钟的河段，我隔周跟 Nina 去散步。",
+      "绕过楼群后是柳树河岸，芦苇后看鹭鸶捕鱼，我低头拉拉链刚好错过。",
+      "在这里和朋友不用硬找话说，还能看到四季变化。"
+    ],
+    "cuePrompts": [
+      "Where is the place?",
+      "How often do you visit it?",
+      "What can you see or do there?",
+      "Why do you enjoy going there?"
+    ]
+  },
+  {
+    "id": 12,
+    "code": "12",
+    "pages": [
+      9
+    ],
+    "title": "Describe a happy person you know",
+    "paragraphs": [
+      [
+        {
+          "text": "I’d say my aunt Mei is easily one of the happiest people I know. She runs a cosy flower shop near our house, so I often ",
+          "highlight": false
+        },
+        {
+          "text": "drop by",
+          "highlight": true
+        },
+        {
+          "text": " for a quick chat. She’s effortlessly warm and has an ",
+          "highlight": false
+        },
+        {
+          "text": "uncanny memory for",
+          "highlight": true
+        },
+        {
+          "text": " all the tiny details people share with her.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "You can always tell she’s ",
+          "highlight": false
+        },
+        {
+          "text": "in high spirits",
+          "highlight": true
+        },
+        {
+          "text": " because she softly ",
+          "highlight": false
+        },
+        {
+          "text": "hums to herself",
+          "highlight": true
+        },
+        {
+          "text": " while arranging bouquets. She also loves retelling funny moments from work. Once, a customer walked in asking for an apology bouquet and wanted to know which flowers looked “the most sorry”. My aunt ",
+          "highlight": false
+        },
+        {
+          "text": "cracked up",
+          "highlight": true
+        },
+        {
+          "text": " so hard she rang my mum straight away, and she was still giggling about it that evening.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "Of course, she has her ",
+          "highlight": false
+        },
+        {
+          "text": "fair share of rough days",
+          "highlight": true
+        },
+        {
+          "text": " like anyone else, yet she genuinely ",
+          "highlight": false
+        },
+        {
+          "text": "finds joy in the mundane",
+          "highlight": true
+        },
+        {
+          "text": ". On quiet afternoons, she pulls a chair outside to ",
+          "highlight": false
+        },
+        {
+          "text": "take a breather",
+          "highlight": true
+        },
+        {
+          "text": " and chat with the bakery owner next door. She’s kept up that routine for years, and her upbeat attitude is honestly ",
+          "highlight": false
+        },
+        {
+          "text": "infectious",
+          "highlight": true
+        },
+        {
+          "text": ".",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "drop by",
+        "zh": "顺路拜访"
+      },
+      {
+        "en": "an uncanny memory for",
+        "zh": "对……有惊人的记忆力"
+      },
+      {
+        "en": "in high spirits",
+        "zh": "兴致勃勃 / 心情极好"
+      },
+      {
+        "en": "hum to oneself",
+        "zh": "轻声哼歌"
+      },
+      {
+        "en": "crack up",
+        "zh": "笑翻了"
+      },
+      {
+        "en": "fair share of rough days",
+        "zh": "也有不少糟心日子"
+      },
+      {
+        "en": "find joy in the mundane",
+        "zh": "在平凡日常中发现乐趣"
+      },
+      {
+        "en": "take a breather",
+        "zh": "歇口气"
+      },
+      {
+        "en": "infectious",
+        "zh": "有感染力的"
+      }
+    ],
+    "category": "人物",
+    "corePhrases": [
+      {
+        "en": "in high spirits",
+        "cue": "姨妈一边整理花束一边哼歌，精神很好"
+      },
+      {
+        "en": "find joy in the mundane",
+        "cue": "平常整理花、和隔壁店主聊天也能开心"
+      }
+    ],
+    "skeleton": [
+      "姨妈 Mei 在家附近开花店，我常过去聊几句。",
+      "她包花时哼歌，有顾客问哪种花看上去最像在道歉，把她逗得一直笑。",
+      "她也有不顺心的时候，但能从寻常小事里找快乐，这种劲头很感染人。"
+    ],
+    "cuePrompts": [
+      "Who is this person?",
+      "How often do you see them?",
+      "What shows that they are happy?",
+      "How do they affect the people around them?"
+    ]
+  },
+  {
+    "id": 13,
+    "code": "13",
+    "pages": [
+      9,
+      10
+    ],
+    "title": "Describe a gift you would like to buy for a friend",
+    "paragraphs": [
+      [
+        {
+          "text": "I’d love to buy my friend Nina a compact pair of binoculars for her birthday. We ",
+          "highlight": false
+        },
+        {
+          "text": "go way back",
+          "highlight": true
+        },
+        {
+          "text": " —four years now. We met in our first week at university when I wandered into the wrong lecture hall and she pointed me in the right direction. We ",
+          "highlight": false
+        },
+        {
+          "text": "hit it off",
+          "highlight": true
+        },
+        {
+          "text": " immediately and have been going on riverside walks ever since.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "Rather than grabbing the first pair I see online, I’d definitely ",
+          "highlight": false
+        },
+        {
+          "text": "pick them out in person",
+          "highlight": true
+        },
+        {
+          "text": " at an outdoor gear shop. Since Nina wears glasses and always prefers to ",
+          "highlight": false
+        },
+        {
+          "text": "pack light",
+          "highlight": true
+        },
+        {
+          "text": ", I’d look for a ",
+          "highlight": false
+        },
+        {
+          "text": "user-friendly",
+          "highlight": true
+        },
+        {
+          "text": " pair that sits comfortably over lenses, focuses smoothly, and slips easily into a coat pocket.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "The idea sparked because she’s recently ",
+          "highlight": false
+        },
+        {
+          "text": "got into",
+          "highlight": true
+        },
+        {
+          "text": " birdwatching. A few weeks ago, she ",
+          "highlight": false
+        },
+        {
+          "text": "caught a glimpse of",
+          "highlight": true
+        },
+        {
+          "text": " a bright blue bird along the river, but it darted off before either of us could ",
+          "highlight": false
+        },
+        {
+          "text": "get a proper look",
+          "highlight": true
+        },
+        {
+          "text": ". She still brings it up every time we pass that spot, so I know a pair of binoculars would really ",
+          "highlight": false
+        },
+        {
+          "text": "come in handy",
+          "highlight": true
+        },
+        {
+          "text": " on our next walk.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "go way back",
+        "zh": "相识很久"
+      },
+      {
+        "en": "hit it off",
+        "zh": "一见如故"
+      },
+      {
+        "en": "pick out in person",
+        "zh": "亲自去挑"
+      },
+      {
+        "en": "pack light",
+        "zh": "轻装出行"
+      },
+      {
+        "en": "user-friendly",
+        "zh": "好用顺手的"
+      },
+      {
+        "en": "get into",
+        "zh": "迷上"
+      },
+      {
+        "en": "catch a glimpse of",
+        "zh": "瞥见"
+      },
+      {
+        "en": "get a proper look",
+        "zh": "看清楚"
+      },
+      {
+        "en": "come in handy",
+        "zh": "派上用场"
+      }
+    ],
+    "category": "物品媒介",
+    "corePhrases": [
+      {
+        "en": "hit it off",
+        "cue": "入学走错教室认识她，第一次见就很投缘"
+      },
+      {
+        "en": "come in handy",
+        "cue": "河边看鸟转瞬飞走，下次望远镜就派得上用场"
+      }
+    ],
+    "skeleton": [
+      "想给四年前认识的朋友 Nina 买生日礼物，小巧的双筒望远镜。",
+      "去户外用品店现场挑，得适合戴眼镜又便于随身装。",
+      "她最近喜欢观鸟，上次蓝鸟转眼飞走，希望下次她能看清。"
+    ],
+    "cuePrompts": [
+      "What gift would you buy?",
+      "Who would you give it to?",
+      "How would you choose it?",
+      "Why would it suit your friend?"
+    ]
+  },
+  {
+    "id": 14,
+    "code": "14",
+    "pages": [
+      10
+    ],
+    "title": "Describe an interesting video you watched",
+    "paragraphs": [
+      [
+        {
+          "text": "One video I found unexpectedly captivating was about a craftsman restoring a vintage mechanical watch. I ",
+          "highlight": false
+        },
+        {
+          "text": "stumbled across",
+          "highlight": true
+        },
+        {
+          "text": " it on my phone while waiting for dinner. My grandfather had recently shown me his broken watch, which really ",
+          "highlight": false
+        },
+        {
+          "text": "piqued my curiosity",
+          "highlight": true
+        },
+        {
+          "text": " about what goes on under the dial.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "The creator ",
+          "highlight": false
+        },
+        {
+          "text": "filmed everything up close",
+          "highlight": true
+        },
+        {
+          "text": " as he carefully ",
+          "highlight": false
+        },
+        {
+          "text": "took the watch apart",
+          "highlight": true
+        },
+        {
+          "text": ", laying every minuscule component out ",
+          "highlight": false
+        },
+        {
+          "text": "in a neat row",
+          "highlight": true
+        },
+        {
+          "text": ". There was barely any commentary, so you could hear every crisp metallic click. Some gears were ",
+          "highlight": false
+        },
+        {
+          "text": "no bigger than specks of dust",
+          "highlight": true
+        },
+        {
+          "text": ", and I was blown away by how ",
+          "highlight": false
+        },
+        {
+          "text": "steady his hands",
+          "highlight": true
+        },
+        {
+          "text": " were. Eventually, he reassembled the whole mechanism, and it ",
+          "highlight": false
+        },
+        {
+          "text": "sprang back to life",
+          "highlight": true
+        },
+        {
+          "text": " with a gentle tick. I actually replayed that second just to hear it again.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "I’d only meant to watch for a minute, yet I ended up watching the entire thing. Later, I sent the link to my grandfather, and we laughed when we realised we’d both replayed the exact same moment. It was ",
+          "highlight": false
+        },
+        {
+          "text": "oddly satisfying",
+          "highlight": true
+        },
+        {
+          "text": ", and it gave us something fun to bond over.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "stumble across",
+        "zh": "偶然刷到"
+      },
+      {
+        "en": "pique my curiosity",
+        "zh": "勾起我的好奇心"
+      },
+      {
+        "en": "film up close",
+        "zh": "特写拍摄"
+      },
+      {
+        "en": "take apart",
+        "zh": "拆开"
+      },
+      {
+        "en": "in a neat row",
+        "zh": "排成整齐的一排"
+      },
+      {
+        "en": "no bigger than specks of dust",
+        "zh": "比灰尘大不了多少"
+      },
+      {
+        "en": "steady hands",
+        "zh": "手很稳"
+      },
+      {
+        "en": "spring back to life",
+        "zh": "重新运转起来 / 恢复生机"
+      },
+      {
+        "en": "oddly satisfying",
+        "zh": "莫名解压 / 治愈"
+      }
+    ],
+    "category": "物品媒介",
+    "corePhrases": [
+      {
+        "en": "stumble across",
+        "cue": "等吃饭刷手机，无意看到修表视频"
+      },
+      {
+        "en": "spring back to life",
+        "cue": "拼回去后，机械表随着一声轻响重新走动"
+      }
+    ],
+    "skeleton": [
+      "等饭时刷到修老机械表的视频，想到爷爷那块坏表。",
+      "镜头贴近拍拆装，小齿轮细如尘点，装回后轻轻一响又走了。",
+      "我和爷爷都回放同一秒，后来多了一个有趣的话题。"
+    ],
+    "cuePrompts": [
+      "What was the video about?",
+      "How did you find it?",
+      "What did you see in the video?",
+      "What made it interesting to you?"
+    ]
+  },
+  {
+    "id": 15,
+    "code": "15",
+    "pages": [
+      11
+    ],
+    "title": "Describe a public building you enjoy visiting",
+    "paragraphs": [
+      [
+        {
+          "text": "My favourite public building is the city’s main library, tucked right beside the central bus station. A classmate recommended it when I was hunting for a quiet Sunday study spot. She told me to ",
+          "highlight": false
+        },
+        {
+          "text": "head straight to",
+          "highlight": true
+        },
+        {
+          "text": " the third floor and grab a window seat, and it’s been my go-to spot ever since.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "From the outside, the architecture looks fairly ",
+          "highlight": false
+        },
+        {
+          "text": "unassuming",
+          "highlight": true
+        },
+        {
+          "text": ", with pale stone walls and a wide glass entrance. Step inside, though, and it feels ",
+          "highlight": false
+        },
+        {
+          "text": "airy and spacious",
+          "highlight": true
+        },
+        {
+          "text": ", opening into a sunlit central atrium. The upstairs windows ",
+          "highlight": false
+        },
+        {
+          "text": "overlook",
+          "highlight": true
+        },
+        {
+          "text": " a neat row of trees. The last time I visited, it poured with rain, and I spent my break watching raindrops drip off the branches—it was ",
+          "highlight": false
+        },
+        {
+          "text": "strangely soothing",
+          "highlight": true
+        },
+        {
+          "text": ".",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "I love going there because I ",
+          "highlight": false
+        },
+        {
+          "text": "get far more done",
+          "highlight": true
+        },
+        {
+          "text": " than I ever could at home; the quiet atmosphere helps me ",
+          "highlight": false
+        },
+        {
+          "text": "get in the zone",
+          "highlight": true
+        },
+        {
+          "text": " immediately. After a few hours of studying, I usually ",
+          "highlight": false
+        },
+        {
+          "text": "browse the shelves",
+          "highlight": true
+        },
+        {
+          "text": ". Recently, I picked up a book on local street names and ",
+          "highlight": false
+        },
+        {
+          "text": "lost myself in",
+          "highlight": true
+        },
+        {
+          "text": " the history behind my own neighbourhood.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "head straight to",
+        "zh": "直奔"
+      },
+      {
+        "en": "unassuming",
+        "zh": "外表朴素不起眼的"
+      },
+      {
+        "en": "airy and spacious",
+        "zh": "通透宽敞"
+      },
+      {
+        "en": "overlook",
+        "zh": "俯瞰 / 面朝"
+      },
+      {
+        "en": "strangely soothing",
+        "zh": "出奇地治愈 / 平静"
+      },
+      {
+        "en": "get far more done",
+        "zh": "效率高得多"
+      },
+      {
+        "en": "get in the zone",
+        "zh": "迅速进入专注状态"
+      },
+      {
+        "en": "browse the shelves",
+        "zh": "逛书架"
+      },
+      {
+        "en": "lose oneself in",
+        "zh": "沉浸于"
+      }
+    ],
+    "category": "地点",
+    "corePhrases": [
+      {
+        "en": "airy and spacious",
+        "cue": "外面低调，进门却通透宽敞"
+      },
+      {
+        "en": "get in the zone",
+        "cue": "图书馆一安静下来，我很快进入学习状态"
+      }
+    ],
+    "skeleton": [
+      "市中心公交站旁的市图书馆，同学推荐三楼窗边。",
+      "外观不起眼，里面有明亮中庭，雨天坐窗边看树枝滴水。",
+      "我在这里学得更专注，学完还会逛书架看本地历史。"
+    ],
+    "cuePrompts": [
+      "What building is it?",
+      "Where is it located?",
+      "What do you do there?",
+      "Why do you like visiting it?"
+    ]
+  },
+  {
+    "id": 16,
+    "code": "16",
+    "pages": [
+      11,
+      12
+    ],
+    "title": "Describe a crowded place you have been to",
+    "paragraphs": [
+      [
+        {
+          "text": "The most crowded place I’ve ever been was a lantern fair in the old quarter of my hometown. I went with my cousin Lily during last year’s Lantern Festival, hoping to see a giant fish-shaped lantern. By the time we got there, the square was ",
+          "highlight": false
+        },
+        {
+          "text": "packed to the brim",
+          "highlight": true
+        },
+        {
+          "text": ", with a massive queue just to pass the gate.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "Once inside, we could only ",
+          "highlight": false
+        },
+        {
+          "text": "shuffle along at a snail’s pace",
+          "highlight": true
+        },
+        {
+          "text": " with the crowd. At one point, a tour group swept between us and I completely ",
+          "highlight": false
+        },
+        {
+          "text": "lost sight of",
+          "highlight": true
+        },
+        {
+          "text": " Lily. Thankfully, we’d ",
+          "highlight": false
+        },
+        {
+          "text": "agreed beforehand",
+          "highlight": true
+        },
+        {
+          "text": " to regroup by the entrance if we ever ",
+          "highlight": false
+        },
+        {
+          "text": "got separated",
+          "highlight": true
+        },
+        {
+          "text": ". Ten minutes later, I spotted her waiting there with two cups of hot tea.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "Being wedged in the middle of that crowd felt ",
+          "highlight": false
+        },
+        {
+          "text": "a bit claustrophobic",
+          "highlight": true
+        },
+        {
+          "text": ", since there was barely room to turn around. Once reunited, we ",
+          "highlight": false
+        },
+        {
+          "text": "escaped to",
+          "highlight": true
+        },
+        {
+          "text": " a quieter side street where we still had a clear view. Watching the fish’s bright orange scales light up one by one ",
+          "highlight": false
+        },
+        {
+          "text": "made the whole ordeal worthwhile",
+          "highlight": true
+        },
+        {
+          "text": ", exhausting as the crowd had been.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "packed to the brim",
+        "zh": "挤得水泄不通"
+      },
+      {
+        "en": "shuffle along at a snail's pace",
+        "zh": "像蜗牛一样挪动"
+      },
+      {
+        "en": "lose sight of",
+        "zh": "跟丢了 / 看不见"
+      },
+      {
+        "en": "agree beforehand",
+        "zh": "事先约定好"
+      },
+      {
+        "en": "get separated",
+        "zh": "走散"
+      },
+      {
+        "en": "claustrophobic",
+        "zh": "让人有幽闭压抑感的"
+      },
+      {
+        "en": "escape to",
+        "zh": "躲到"
+      },
+      {
+        "en": "make the whole ordeal worthwhile",
+        "zh": "让这番折腾值回票价"
+      }
+    ],
+    "category": "地点",
+    "corePhrases": [
+      {
+        "en": "packed to the brim",
+        "cue": "灯会广场挤得满满当当，连进门都得排长队"
+      },
+      {
+        "en": "shuffle along at a snail's pace",
+        "cue": "人太多，只能挪着小步往前走"
+      }
+    ],
+    "skeleton": [
+      "元宵节跟表姐 Lily 到老城区灯会看大鱼灯。",
+      "人群中走散，依约回入口集合，她已经买好两杯热茶。",
+      "最后从安静小巷看到鱼鳞逐片亮起，虽然累还是值得。"
+    ],
+    "cuePrompts": [
+      "Where was this place?",
+      "When and why did you go there?",
+      "What happened in the crowd?",
+      "How did the experience make you feel?"
+    ]
+  },
+  {
+    "id": 17,
+    "code": "17",
+    "pages": [
+      12,
+      13
+    ],
+    "title": "Describe a noisy place you have been to",
+    "paragraphs": [
+      [
+        {
+          "text": "One of the loudest places I’ve visited recently was an indoor food market near the main railway station. I headed there with a friend on a Saturday night, keen to sample snacks from a bunch of different stalls.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "The second we stepped inside, the noise was ",
+          "highlight": false
+        },
+        {
+          "text": "practically deafening",
+          "highlight": true
+        },
+        {
+          "text": ": metal ladles clanging against ",
+          "highlight": false
+        },
+        {
+          "text": "sizzling woks",
+          "highlight": true
+        },
+        {
+          "text": ", pop music blaring, and vendors ",
+          "highlight": false
+        },
+        {
+          "text": "barking out order numbers",
+          "highlight": true
+        },
+        {
+          "text": " every few seconds. We squeezed onto a long shared table with some fried noodles, yet we could barely ",
+          "highlight": false
+        },
+        {
+          "text": "hear ourselves think",
+          "highlight": true
+        },
+        {
+          "text": ". At one point, I asked how her new job was going. She completely ",
+          "highlight": false
+        },
+        {
+          "text": "misheard",
+          "highlight": true
+        },
+        {
+          "text": " me and handed me a bottle of chilli sauce instead, which made us both ",
+          "highlight": false
+        },
+        {
+          "text": "burst out laughing",
+          "highlight": true
+        },
+        {
+          "text": ".",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "I think the acoustics made it ten times worse. Because of the high metal roof and ",
+          "highlight": false
+        },
+        {
+          "text": "open layout",
+          "highlight": true
+        },
+        {
+          "text": ", every sound seemed to ",
+          "highlight": false
+        },
+        {
+          "text": "echo off the walls",
+          "highlight": true
+        },
+        {
+          "text": ". We had to ",
+          "highlight": false
+        },
+        {
+          "text": "lean right in",
+          "highlight": true
+        },
+        {
+          "text": " just to catch half a sentence. The food was fantastic, though afterwards we wandered somewhere quieter so we could actually finish our conversation.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "practically deafening",
+        "zh": "几乎震耳欲聋"
+      },
+      {
+        "en": "sizzling woks",
+        "zh": "滋滋作响的炒锅"
+      },
+      {
+        "en": "bark out order numbers",
+        "zh": "大声叫号"
+      },
+      {
+        "en": "hear ourselves think",
+        "zh": "听清自己脑子里的声音 / 吵得没法思考"
+      },
+      {
+        "en": "mishear",
+        "zh": "听错"
+      },
+      {
+        "en": "burst out laughing",
+        "zh": "大笑起来"
+      },
+      {
+        "en": "open layout",
+        "zh": "开放式格局"
+      },
+      {
+        "en": "echo off the walls",
+        "zh": "在墙间回荡"
+      },
+      {
+        "en": "lean right in",
+        "zh": "凑近身子"
+      }
+    ],
+    "category": "地点",
+    "corePhrases": [
+      {
+        "en": "practically deafening",
+        "cue": "进市场就听到炒锅、音乐和喊号，几乎震耳欲聋"
+      },
+      {
+        "en": "burst out laughing",
+        "cue": "问工作却被递辣椒酱，两人一下笑出声"
+      }
+    ],
+    "skeleton": [
+      "周六晚上和朋友去火车站旁的室内美食市场。",
+      "锅铲响、放音乐、摊贩喊号，朋友没听清我的问题，递了辣椒酱。",
+      "金属高顶带回声，饭好吃，聊完天得再找个安静地方。"
+    ],
+    "cuePrompts": [
+      "Where was the noisy place?",
+      "Why did you go there?",
+      "What made it so loud?",
+      "How did you react to the noise?"
+    ]
+  },
+  {
+    "id": 18,
+    "code": "18",
+    "pages": [
+      13
+    ],
+    "title": "Describe a skill you learned as a child",
+    "paragraphs": [
+      [
+        {
+          "text": "I learned to ride a bike when I was seven, with my dad coaching me in the courtyard behind our apartment block. I’d been thrilled at first, yet the second he ",
+          "highlight": false
+        },
+        {
+          "text": "took the training wheels off",
+          "highlight": true
+        },
+        {
+          "text": ", I ",
+          "highlight": false
+        },
+        {
+          "text": "got cold feet",
+          "highlight": true
+        },
+        {
+          "text": ", planted both feet firmly on the ground, and begged him to put them back on.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "He started by having me ",
+          "highlight": false
+        },
+        {
+          "text": "push off",
+          "highlight": true
+        },
+        {
+          "text": " with my feet so I could ",
+          "highlight": false
+        },
+        {
+          "text": "get a feel for balancing",
+          "highlight": true
+        },
+        {
+          "text": ". Next, he gripped the back of the saddle and ",
+          "highlight": false
+        },
+        {
+          "text": "jogged alongside",
+          "highlight": true
+        },
+        {
+          "text": " me while I pedalled. On my fourth attempt, I assumed he was still holding on—until I heard him cheering from across the courtyard. Realising he’d ",
+          "highlight": false
+        },
+        {
+          "text": "let go",
+          "highlight": true
+        },
+        {
+          "text": ", I spun round to look and ",
+          "highlight": false
+        },
+        {
+          "text": "veered straight into",
+          "highlight": true
+        },
+        {
+          "text": " a patch of grass. Luckily, I wasn’t hurt, and a few tries later, I ",
+          "highlight": false
+        },
+        {
+          "text": "managed a full lap",
+          "highlight": true
+        },
+        {
+          "text": " all by myself.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "It gave me ",
+          "highlight": false
+        },
+        {
+          "text": "a huge sense of freedom",
+          "highlight": true
+        },
+        {
+          "text": " —the very first time I’d travelled any real distance under my own steam. The next weekend, we cycled to a bakery together, and I spent the whole ride determined to beat him there.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "take the training wheels off",
+        "zh": "拆掉辅助轮"
+      },
+      {
+        "en": "get cold feet",
+        "zh": "临阵退缩 / 怂了"
+      },
+      {
+        "en": "push off",
+        "zh": "蹬地起步"
+      },
+      {
+        "en": "get a feel for balancing",
+        "zh": "找到平衡感"
+      },
+      {
+        "en": "jog alongside",
+        "zh": "在旁边慢跑"
+      },
+      {
+        "en": "let go",
+        "zh": "松手"
+      },
+      {
+        "en": "veer straight into",
+        "zh": "一头扎进 / 拐进"
+      },
+      {
+        "en": "manage a full lap",
+        "zh": "成功骑完一整圈"
+      },
+      {
+        "en": "a huge sense of freedom",
+        "zh": "巨大的自由感"
+      }
+    ],
+    "category": "经历",
+    "corePhrases": [
+      {
+        "en": "get cold feet",
+        "cue": "爸爸拆掉辅助轮，我突然胆怯"
+      },
+      {
+        "en": "a huge sense of freedom",
+        "cue": "头一回靠自己骑出一段路，觉得特别自由"
+      }
+    ],
+    "skeleton": [
+      "七岁在楼后院里跟爸爸学骑车，拆掉辅助轮后很害怕。",
+      "先用脚蹬地找平衡，后来爸爸扶车尾陪跑，放手后我一回头骑进了草地。",
+      "又试几次终于独骑一圈，下一周就想骑赢爸爸。"
+    ],
+    "cuePrompts": [
+      "What skill did you learn?",
+      "How old were you and who helped you?",
+      "How did you practise it?",
+      "How did you feel when you could do it?"
+    ]
+  },
+  {
+    "id": 19,
+    "code": "19",
+    "pages": [
+      13,
+      14
+    ],
+    "title": "Describe a time when you got up early",
+    "paragraphs": [
+      [
+        {
+          "text": "I hauled myself out of bed ",
+          "highlight": false
+        },
+        {
+          "text": "at the crack of dawn",
+          "highlight": true
+        },
+        {
+          "text": " —4:30 a.m.—one morning last summer to catch the sunrise with a friend. We were staying near a hill with a viewing platform, and since we were ",
+          "highlight": false
+        },
+        {
+          "text": "due to catch a train",
+          "highlight": true
+        },
+        {
+          "text": " home later that day, it was our last shot. When my alarm went off, I lay there ",
+          "highlight": false
+        },
+        {
+          "text": "second-guessing",
+          "highlight": true
+        },
+        {
+          "text": " why on earth I’d agreed to such an ungodly hour. Still, we threw on warm jackets, filled a flask with hot tea, and ",
+          "highlight": false
+        },
+        {
+          "text": "set off",
+          "highlight": true
+        },
+        {
+          "text": " in the pitch dark. Most of the climb was a ",
+          "highlight": false
+        },
+        {
+          "text": "steep flight of steps",
+          "highlight": true
+        },
+        {
+          "text": ", and within minutes we were too ",
+          "highlight": false
+        },
+        {
+          "text": "out of breath",
+          "highlight": true
+        },
+        {
+          "text": " to talk. When we finally reached the summit, a thick ",
+          "highlight": false
+        },
+        {
+          "text": "blanket of mist",
+          "highlight": true
+        },
+        {
+          "text": " lay over the town. We stood sipping our tea as the sun crept up and the rooftops slowly ",
+          "highlight": false
+        },
+        {
+          "text": "came into view",
+          "highlight": true
+        },
+        {
+          "text": ".",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "By then, the crisp air and shifting sky had woken me right up. I’d grumbled plenty on the way up, yet I was genuinely glad my friend had ",
+          "highlight": false
+        },
+        {
+          "text": "talked me into",
+          "highlight": true
+        },
+        {
+          "text": " going. It was such a peaceful way to wrap up the trip.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "at the crack of dawn",
+        "zh": "天刚蒙蒙亮 / 大清早"
+      },
+      {
+        "en": "be due to catch a train",
+        "zh": "按计划要赶火车"
+      },
+      {
+        "en": "second-guess",
+        "zh": "后悔 / 怀疑自己的决定"
+      },
+      {
+        "en": "set off",
+        "zh": "出发"
+      },
+      {
+        "en": "steep flight of steps",
+        "zh": "陡峭的一长段台阶"
+      },
+      {
+        "en": "out of breath",
+        "zh": "上气不接下气"
+      },
+      {
+        "en": "a blanket of mist",
+        "zh": "一层薄雾"
+      },
+      {
+        "en": "come into view",
+        "zh": "映入眼帘"
+      },
+      {
+        "en": "talk sb. into",
+        "zh": "说服某人去做"
+      }
+    ],
+    "category": "经历",
+    "corePhrases": [
+      {
+        "en": "at the crack of dawn",
+        "cue": "为赶上日出，凌晨四点半从床上爬起来"
+      },
+      {
+        "en": "out of breath",
+        "cue": "台阶太陡，爬没多久就喘得说不了话"
+      }
+    ],
+    "skeleton": [
+      "去年夏天返程前，四点半起床和朋友爬山看日出。",
+      "摸黑带着热茶往上爬，山顶下雾罩小镇，太阳出来后屋顶慢慢显现。",
+      "上山时抱怨，看到风景后庆幸被说动，觉得旅行收得很平静。"
+    ],
+    "cuePrompts": [
+      "When did you get up early?",
+      "Why did you have to get up?",
+      "What did you do that morning?",
+      "How did you feel by the end?"
+    ]
+  },
+  {
+    "id": 20,
+    "code": "20",
+    "pages": [
+      14
+    ],
+    "title": "Describe a person who is good at making things by hand",
+    "paragraphs": [
+      [
+        {
+          "text": "My friend Nina ",
+          "highlight": false
+        },
+        {
+          "text": "has a real knack for",
+          "highlight": true
+        },
+        {
+          "text": " making things by hand. She loves ",
+          "highlight": false
+        },
+        {
+          "text": "upcycling",
+          "highlight": true
+        },
+        {
+          "text": " old clothes into practical fabric items like tote bags and pencil cases. Once, she turned a worn-out pair of jeans into a tote and left one of the back pockets on the outside as a handy spot for her keys.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "One afternoon, I watched her sew a pencil case for her younger brother. She ran the long seams through a basic sewing machine and ",
+          "highlight": false
+        },
+        {
+          "text": "stitched the ends by hand",
+          "highlight": true
+        },
+        {
+          "text": " for a neat finish. Halfway through, the zip ",
+          "highlight": false
+        },
+        {
+          "text": "got caught in the lining",
+          "highlight": true
+        },
+        {
+          "text": ". Rather than ",
+          "highlight": false
+        },
+        {
+          "text": "cutting corners",
+          "highlight": true
+        },
+        {
+          "text": " and leaving it messy, she patiently spent half an hour ",
+          "highlight": false
+        },
+        {
+          "text": "unpicking the stitches",
+          "highlight": true
+        },
+        {
+          "text": " and redoing that whole section.",
+          "highlight": false
+        }
+      ],
+      [
+        {
+          "text": "What really impresses me is her ",
+          "highlight": false
+        },
+        {
+          "text": "keen eye for",
+          "highlight": true
+        },
+        {
+          "text": " both style and durability. Knowing her brother can be quite ",
+          "highlight": false
+        },
+        {
+          "text": "rough on his belongings",
+          "highlight": true
+        },
+        {
+          "text": ", she ",
+          "highlight": false
+        },
+        {
+          "text": "reinforced",
+          "highlight": true
+        },
+        {
+          "text": " the corners so they wouldn’t fray. He still uses it daily, and it’s ",
+          "highlight": false
+        },
+        {
+          "text": "held up remarkably well",
+          "highlight": true
+        },
+        {
+          "text": " —which says a lot about the care she pours into her craft.",
+          "highlight": false
+        }
+      ]
+    ],
+    "phrases": [
+      {
+        "en": "have a real knack for",
+        "zh": "对……很有天赋 / 手巧"
+      },
+      {
+        "en": "upcycle",
+        "zh": "旧物改造 / 升级再利用"
+      },
+      {
+        "en": "stitch by hand",
+        "zh": "手工缝制"
+      },
+      {
+        "en": "get caught in the lining",
+        "zh": "卡进里布里"
+      },
+      {
+        "en": "cut corners",
+        "zh": "偷工减料 / 图省事"
+      },
+      {
+        "en": "unpick the stitches",
+        "zh": "拆线"
+      },
+      {
+        "en": "a keen eye for",
+        "zh": "对……有敏锐眼光"
+      },
+      {
+        "en": "rough on his belongings",
+        "zh": "用东西毛手毛脚 / 不爱惜"
+      },
+      {
+        "en": "reinforce",
+        "zh": "加固"
+      },
+      {
+        "en": "hold up remarkably well",
+        "zh": "非常耐造 / 经久耐用"
+      }
+    ],
+    "category": "人物",
+    "corePhrases": [
+      {
+        "en": "have a real knack for",
+        "cue": "Nina 很会用旧布做出实用的东西"
+      },
+      {
+        "en": "cut corners",
+        "cue": "拉链卡住，她肯花半小时拆线重缝"
+      }
+    ],
+    "skeleton": [
+      "朋友 Nina 擅长旧衣改造，把旧牛仔裤做成保留口袋的托特包。",
+      "看她给弟弟做笔袋，拉链卡进里布，她拆线重缝。",
+      "知道弟弟用东西不仔细，她特意加固四角，笔袋到现在还好好的。"
+    ],
+    "cuePrompts": [
+      "Who is this person?",
+      "What kinds of things do they make?",
+      "How do they make them?",
+      "What impresses you about their work?"
+    ]
+  }
+]
